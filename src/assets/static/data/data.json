@@ -1,0 +1,144 @@
+{
+  "brand": {
+    "name": "NexusHub",
+    "tagline": "Analytics Reimagined",
+    "version": "1.0.0"
+  },
+  "user": {
+    "name": "Yash Chaudhary",
+    "username": "@yash.chaudhary",
+    "role": "Administrator",
+    "avatar": "assets/static/images/faces/1.jpg",
+    "email": "yash.chaudhary@nexushub.io",
+    "joined": "2024-03-15"
+  },
+  "kpis": [
+    {
+      "id": "revenue",
+      "label": "Total Revenue",
+      "value": 284750,
+      "formatted": "$284.75K",
+      "change": 12.5,
+      "trend": "up",
+      "icon": "currency-dollar",
+      "color": "primary"
+    },
+    {
+      "id": "customers",
+      "label": "Active Customers",
+      "value": 18394,
+      "formatted": "18,394",
+      "change": 8.2,
+      "trend": "up",
+      "icon": "people-fill",
+      "color": "info"
+    },
+    {
+      "id": "orders",
+      "label": "Orders",
+      "value": 4218,
+      "formatted": "4,218",
+      "change": -2.4,
+      "trend": "down",
+      "icon": "bag-check-fill",
+      "color": "warning"
+    },
+    {
+      "id": "conversion",
+      "label": "Conversion Rate",
+      "value": 3.64,
+      "formatted": "3.64%",
+      "change": 0.8,
+      "trend": "up",
+      "icon": "graph-up-arrow",
+      "color": "success"
+    }
+  ],
+  "revenueChart": {
+    "categories": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "series": [
+      {
+        "name": "This Year",
+        "data": [18500, 22400, 19800, 24600, 28300, 31200, 29800, 33400, 35600, 38900, 41200, 43800]
+      },
+      {
+        "name": "Last Year",
+        "data": [15200, 18900, 17400, 21300, 24100, 26800, 25700, 28900, 30200, 32400, 34100, 36800]
+      }
+    ]
+  },
+  "regionChart": {
+    "categories": ["North America", "Europe", "Asia", "South America", "Africa", "Oceania"],
+    "data": [38, 28, 22, 6, 4, 2]
+  },
+  "trafficSources": [
+    {"source": "Organic Search", "visits": 42318, "percentage": 42, "color": "primary"},
+    {"source": "Direct", "visits": 28214, "percentage": 28, "color": "success"},
+    {"source": "Social Media", "visits": 15109, "percentage": 15, "color": "warning"},
+    {"source": "Referral", "visits": 10073, "percentage": 10, "color": "info"},
+    {"source": "Email", "visits": 5037, "percentage": 5, "color": "danger"}
+  ],
+  "recentOrders": [
+    {"id": "ORD-7845", "customer": "Rohan Sharma", "product": "Premium Plan (Annual)", "amount": "$1,299.00", "status": "Completed", "statusColor": "success", "date": "2026-12-10"},
+    {"id": "ORD-7844", "customer": "Priya Mehta", "product": "Pro Plan (Monthly)", "amount": "$149.00", "status": "Processing", "statusColor": "warning", "date": "2026-12-10"},
+    {"id": "ORD-7843", "customer": "Arjun Patel", "product": "Starter Plan (Annual)", "amount": "$599.00", "status": "Completed", "statusColor": "success", "date": "2026-12-09"},
+    {"id": "ORD-7842", "customer": "Ananya Singh", "product": "Enterprise (Custom)", "amount": "$4,999.00", "status": "Completed", "statusColor": "success", "date": "2026-12-09"},
+    {"id": "ORD-7841", "customer": "Vikram Rao", "product": "Pro Plan (Annual)", "amount": "$1,499.00", "status": "Cancelled", "statusColor": "danger", "date": "2026-12-08"},
+    {"id": "ORD-7840", "customer": "Sneha Iyer", "product": "Starter Plan (Monthly)", "amount": "$59.00", "status": "Completed", "statusColor": "success", "date": "2026-12-08"},
+    {"id": "ORD-7839", "customer": "Karan Gupta", "product": "Premium Plan (Monthly)", "amount": "$129.00", "status": "Processing", "statusColor": "warning", "date": "2026-12-07"},
+    {"id": "ORD-7838", "customer": "Divya Nair", "product": "Pro Plan (Annual)", "amount": "$1,499.00", "status": "Completed", "statusColor": "success", "date": "2026-12-07"}
+  ],
+  "topProducts": [
+    {"name": "NexusAnalytics Pro", "category": "Software", "sales": 1248, "revenue": "$124,800", "growth": 15.2, "image": "analytics"},
+    {"name": "DataSync Enterprise", "category": "Service", "sales": 824, "revenue": "$82,400", "growth": 8.4, "image": "sync"},
+    {"name": "InsightDash Suite", "category": "Software", "sales": 612, "revenue": "$61,200", "growth": -3.1, "image": "dash"},
+    {"name": "CloudConnect API", "category": "API", "sales": 489, "revenue": "$48,900", "growth": 22.7, "image": "cloud"},
+    {"name": "SmartReport Builder", "category": "Tool", "sales": 367, "revenue": "$36,700", "growth": 5.8, "image": "report"}
+  ],
+  "recentActivity": [
+    {"user": "Rohan Sharma", "action": "upgraded to Premium Plan", "time": "2 minutes ago", "avatar": "assets/static/images/faces/2.jpg"},
+    {"user": "Priya Mehta", "action": "signed up for a trial", "time": "15 minutes ago", "avatar": "assets/static/images/faces/3.jpg"},
+    {"user": "Ananya Singh", "action": "contacted sales team", "time": "1 hour ago", "avatar": "assets/static/images/faces/5.jpg"},
+    {"user": "Vikram Rao", "action": "cancelled subscription", "time": "3 hours ago", "avatar": "assets/static/images/faces/4.jpg"},
+    {"user": "Sneha Iyer", "action": "left a 5-star review", "time": "5 hours ago", "avatar": "assets/static/images/faces/1.jpg"}
+  ],
+  "customers": [
+    {"id": 1, "name": "Rohan Sharma", "email": "rohan.s@gmail.com", "phone": "+91 98765 43210", "country": "India", "plan": "Premium", "status": "Active", "spent": "$4,299", "avatar": "assets/static/images/faces/2.jpg"},
+    {"id": 2, "name": "Priya Mehta", "email": "priya.m@outlook.com", "phone": "+91 98123 45678", "country": "India", "plan": "Pro", "status": "Active", "spent": "$1,490", "avatar": "assets/static/images/faces/3.jpg"},
+    {"id": 3, "name": "Arjun Patel", "email": "arjun.p@yahoo.com", "phone": "+91 99887 76655", "country": "India", "plan": "Starter", "status": "Active", "spent": "$599", "avatar": "assets/static/images/faces/4.jpg"},
+    {"id": 4, "name": "Ananya Singh", "email": "ananya@nexustech.io", "phone": "+91 97766 55443", "country": "India", "plan": "Enterprise", "status": "Active", "spent": "$24,999", "avatar": "assets/static/images/faces/5.jpg"},
+    {"id": 5, "name": "Vikram Rao", "email": "vikram.rao@gmail.com", "phone": "+91 98877 66554", "country": "India", "plan": "Pro", "status": "Inactive", "spent": "$2,998", "avatar": "assets/static/images/faces/1.jpg"},
+    {"id": 6, "name": "Sneha Iyer", "email": "sneha.iyer@live.com", "phone": "+91 99887 65432", "country": "India", "plan": "Starter", "status": "Active", "spent": "$118", "avatar": "assets/static/images/faces/2.jpg"},
+    {"id": 7, "name": "Karan Gupta", "email": "karan.g@gmail.com", "phone": "+91 97654 32109", "country": "India", "plan": "Premium", "status": "Active", "spent": "$1,548", "avatar": "assets/static/images/faces/3.jpg"},
+    {"id": 8, "name": "Divya Nair", "email": "divya.n@gmail.com", "phone": "+91 99877 66553", "country": "India", "plan": "Pro", "status": "Active", "spent": "$2,998", "avatar": "assets/static/images/faces/4.jpg"},
+    {"id": 9, "name": "Aditya Kumar", "email": "aditya.k@outlook.com", "phone": "+91 98765 12345", "country": "India", "plan": "Starter", "status": "Trial", "spent": "$0", "avatar": "assets/static/images/faces/5.jpg"},
+    {"id": 10, "name": "Meera Joshi", "email": "meera.j@gmail.com", "phone": "+91 97823 45678", "country": "India", "plan": "Pro", "status": "Active", "spent": "$1,490", "avatar": "assets/static/images/faces/1.jpg"}
+  ],
+  "products": [
+    {"id": 1, "name": "NexusAnalytics Pro", "sku": "NAP-001", "category": "Software", "price": "$99/mo", "stock": "∞", "status": "Active", "rating": 4.8},
+    {"id": 2, "name": "DataSync Enterprise", "sku": "DSE-002", "category": "Service", "price": "$499/mo", "stock": "∞", "status": "Active", "rating": 4.6},
+    {"id": 3, "name": "InsightDash Suite", "sku": "IDS-003", "category": "Software", "price": "$149/mo", "stock": "∞", "status": "Active", "rating": 4.5},
+    {"id": 4, "name": "CloudConnect API", "sku": "CCA-004", "category": "API", "price": "$49/mo", "stock": "∞", "status": "Active", "rating": 4.9},
+    {"id": 5, "name": "SmartReport Builder", "sku": "SRB-005", "category": "Tool", "price": "$79/mo", "stock": "∞", "status": "Active", "rating": 4.4},
+    {"id": 6, "name": "AI Insights Module", "sku": "AIM-006", "category": "AI/ML", "price": "$199/mo", "stock": "Limited", "status": "Active", "rating": 4.7},
+    {"id": 7, "name": "DataVault Storage", "sku": "DVS-007", "category": "Storage", "price": "$29/mo", "stock": "∞", "status": "Active", "rating": 4.3},
+    {"id": 8, "name": "Legacy Dashboard", "sku": "LDA-008", "category": "Software", "price": "$39/mo", "stock": "Deprecated", "status": "Discontinued", "rating": 3.8}
+  ],
+  "notifications": [
+    {"type": "order", "title": "New order received", "message": "Order #ORD-7845 for $1,299", "time": "2 min ago", "icon": "bag-check", "color": "success", "read": false},
+    {"type": "user", "title": "New user signup", "message": "Priya Mehta started a trial", "time": "15 min ago", "icon": "person-plus", "color": "info", "read": false},
+    {"type": "alert", "title": "Server load high", "message": "API server at 82% capacity", "time": "1 hour ago", "icon": "exclamation-triangle", "color": "warning", "read": true},
+    {"type": "payment", "title": "Payment received", "message": "$4,999 from Ananya Singh", "time": "2 hours ago", "icon": "cash-coin", "color": "success", "read": true}
+  ],
+  "performanceMetrics": {
+    "weeklyVisits": {
+      "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "data": [4200, 5100, 4800, 6200, 7100, 8400, 6800]
+    },
+    "deviceBreakdown": [
+      {"device": "Desktop", "percentage": 52, "color": "primary"},
+      {"device": "Mobile", "percentage": 38, "color": "info"},
+      {"device": "Tablet", "percentage": 10, "color": "warning"}
+    ]
+  }
+}
