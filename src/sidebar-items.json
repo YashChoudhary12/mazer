@@ -1,12 +1,40 @@
 [
   {
-    "name": "Menu",
+    "name": "Main",
     "isTitle": true
   },
   {
     "name": "Dashboard",
     "url": "index.html",
     "icon": "grid-fill"
+  },
+  {
+    "name": "Analytics",
+    "url": "analytics.html",
+    "icon": "graph-up-arrow"
+  },
+  {
+    "name": "Business",
+    "isTitle": true
+  },
+  {
+    "name": "Products",
+    "url": "products.html",
+    "icon": "box-seam-fill"
+  },
+  {
+    "name": "Customers",
+    "url": "customers.html",
+    "icon": "people-fill"
+  },
+  {
+    "name": "Orders",
+    "url": "orders.html",
+    "icon": "bag-check-fill"
+  },
+  {
+    "name": "UI Elements",
+    "isTitle": true
   },
   {
     "name": "Components",
@@ -88,81 +116,7 @@
     ]
   },
   {
-    "name": "Extra Components",
-    "key": "extra-component",
-    "icon": "collection-fill",
-    "submenu": [
-      {
-        "name": "Avatar",
-        "url": "extra-component-avatar.html"
-      },
-      {
-        "name": "Comment",
-        "url": "extra-component-comment.html"
-      },
-      {
-        "name": "Divider",
-        "url": "extra-component-divider.html"
-      },
-      {
-        "name": "Date Picker",
-        "url": "extra-component-date-picker.html"
-      },
-      {
-        "name": "Flag",
-        "url": "extra-component-flag.html"
-      },
-      {
-        "name": "Sweet Alert",
-        "url": "extra-component-sweetalert.html"
-      },
-      {
-        "name": "Toastify",
-        "url": "extra-component-toastify.html"
-      },
-      {
-        "name": "Rating",
-        "url": "extra-component-rating.html"
-      },
-      {
-        "name": "GLightbox",
-        "url": "extra-component-glightbox.html"
-      }
-    ]
-  },
-  {
-    "name": "Layouts",
-    "key": "layout",
-    "icon": "grid-1x2-fill",
-    "submenu": [
-      {
-        "name": "Default Layout",
-        "url": "layout-default.html"
-      },
-      {
-        "name": "1 Column",
-        "url": "layout-vertical-1-column.html"
-      },
-      {
-        "name": "Vertical Navbar",
-        "url": "layout-vertical-navbar.html"
-      },
-      {
-        "name": "RTL Layout",
-        "url": "layout-rtl.html"
-      },
-      {
-        "name": "Horizontal Menu",
-        "url": "layout-horizontal.html"
-      }
-    ]
-  },
-  {
-    "name": "Forms & Tables",
-    "isTitle": true
-  },
-  {
-    "name": "Form Elements",
+    "name": "Forms",
     "key": "form-element",
     "icon": "hexagon-fill",
     "submenu": [
@@ -193,105 +147,9 @@
     ]
   },
   {
-    "name": "Form Layout",
-    "url": "form-layout.html",
-    "icon": "file-earmark-medical-fill"
-  },
-  {
-    "name": "Form Validation",
-    "icon": "journal-check",
-    "key": "form-validation",
-    "submenu": [
-      {
-        "name": "Parsley",
-        "url": "form-validation-parsley.html"
-      }
-    ]
-  },
-  {
-    "name": "Form Editor",
-    "icon": "pen-fill",
-    "key": "form-editor",
-    "submenu": [
-      {
-        "name": "Quill",
-        "url": "form-editor-quill.html"
-      },
-      {
-        "name": "CKEditor",
-        "url": "form-editor-ckeditor.html"
-      },
-      {
-        "name": "Summernote",
-        "url": "form-editor-summernote.html"
-      },
-      {
-        "name": "TinyMCE",
-        "url": "form-editor-tinymce.html"
-      }
-    ]
-  },
-  {
-    "name": "Table",
+    "name": "Tables",
     "url": "table.html",
     "icon": "grid-1x2-fill"
-  },
-  {
-    "name": "Datatables",
-    "key": "table-datatable",
-    "icon": "file-earmark-spreadsheet-fill",
-    "submenu": [
-      {
-        "name": "Datatable",
-        "url": "table-datatable.html"
-      },
-      {
-        "name": "Datatable (jQuery)",
-        "url": "table-datatable-jquery.html"
-      }
-    ]
-  },
-  {
-    "name": "Extra UI",
-    "isTitle": true
-  },
-  {
-    "name": "Widgets",
-    "key": "ui-widgets",
-    "icon": "pentagon-fill",
-    "submenu": [
-      {
-        "name": "Chatbox",
-        "url": "ui-widgets-chatbox.html"
-      },
-      {
-        "name": "Pricing",
-        "url": "ui-widgets-pricing.html"
-      },
-      {
-        "name": "To-do List",
-        "url": "ui-widgets-todolist.html"
-      }
-    ]
-  },
-  {
-    "name": "Icons",
-    "key": "ui-icons",
-    "icon": "egg-fill",
-    "submenu": [
-      {
-        "name": "Bootstrap Icons ",
-        "url": "ui-icons-bootstrap-icons.html"
-      },
-      {
-        "name": "Fontawesome",
-        "url": "ui-icons-fontawesome.html"
-      },
-      {
-        "name": "Dripicons",
-        "url": "ui-icons-dripicons.html"
-      }
-    ]
   },
   {
     "name": "Charts",
@@ -309,108 +167,18 @@
     ]
   },
   {
-    "name": "File Uploader",
-    "key": "ui-file",
-    "icon": "cloud-arrow-up-fill",
-    "url": "ui-file-uploader.html"
-  },
-  {
-    "name": "Maps",
-    "key": "ui-map",
-    "icon": "map-fill",
-    "submenu": [
-      {
-        "name": "Google Map",
-        "url": "ui-map-google-map.html"
-      },
-      {
-        "name": "JS Vector Map",
-        "url": "ui-map-jsvectormap.html"
-      },
-			{
-				"name": "Leaflet Map",
-				"url": "ui-map-leaflet.html"
-			},
-			{
-				"name": "OpenLayers Map",
-				"url": "ui-map-openlayers.html"
-			}
-    ]
-  },
-  {
-    "name": "Multi-level Menu",
-    "key": "ui-multi-level-menu",
-    "icon": "three-dots",
-    "submenu": [
-      {
-        "name": "First Level",
-        "key": "ui-multi-level-menu",
-        "url": "#",
-        "submenu": [
-          {
-            "name": "Second Level",
-            "url": "ui-multi-level-menu.html"
-          },
-          {
-            "name": "Second Level Menu",
-            "url": "#"
-          }
-        ]
-      },
-      {
-        "name": "Another Menu",
-        "url": "#",
-        "submenu": [
-          {
-            "name": "Second Level Menu",
-            "url": "#"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "name": "Pages",
+    "name": "Account",
     "isTitle": true
   },
   {
-    "name": "Email Application",
-    "key": "application-email",
-    "icon": "envelope-fill",
-    "url": "application-email.html"
+    "name": "Profile",
+    "url": "account-profile.html",
+    "icon": "person-circle"
   },
   {
-    "name": "Chat Application",
-    "key": "application-chat",
-    "icon": "chat-dots-fill",
-    "url": "application-chat.html"
-  },
-  {
-    "name": "Photo Gallery",
-    "key": "application-gallery",
-    "icon": "image-fill",
-    "url": "application-gallery.html"
-  },
-  {
-    "name": "Checkout Page",
-    "key": "application-checkout",
-    "icon": "basket-fill",
-    "url": "application-checkout.html"
-  },
-  {
-    "name": "Account",
-    "key": "account",
-    "icon": "person-circle",
-    "submenu": [
-      {
-        "name": "Profile",
-        "url": "account-profile.html"
-      },
-      {
-        "name": "Security",
-        "url": "account-security.html"
-      }
-    ]
+    "name": "Security",
+    "url": "account-security.html",
+    "icon": "shield-lock-fill"
   },
   {
     "name": "Authentication",
@@ -432,44 +200,12 @@
     ]
   },
   {
-    "name": "Errors",
-    "key": "error",
-    "icon": "x-octagon-fill",
-    "submenu": [
-      {
-        "name": "403",
-        "url": "error-403.html"
-      },
-      {
-        "name": "404",
-        "url": "error-404.html"
-      },
-      {
-        "name": "500",
-        "url": "error-500.html"
-      }
-    ]
-  },
-  {
-    "name": "Raise Support",
+    "name": "About",
     "isTitle": true
   },
   {
-    "name": "Documentation",
-    "key": "error",
-    "icon": "life-preserver",
-    "url": "https://zuramai.github.io/mazer/docs"
-  },
-  {
-    "name": "Contribute",
-    "key": "error",
-    "url": "https://github.com/zuramai/mazer/blob/main/CONTRIBUTING.md",
-    "icon": "puzzle"
-  },
-  {
-    "name": "Donate",
-    "key": "error",
-    "url": "https://github.com/sponsors/zuramai",
-    "icon": "cash"
+    "name": "Project Info",
+    "icon": "info-circle-fill",
+    "url": "about.html"
   }
 ]

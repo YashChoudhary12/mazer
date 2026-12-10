@@ -1,0 +1,95 @@
+{% set title = 'About' %}
+{% set filename = 'about.html' %}
+
+{% extends 'src/layouts/master.html' %}
+
+{% block content %}
+<div class="page-heading">
+    <h3>About This Project</h3>
+    <p class="text-muted mb-0">Front-End Skill Assessment submission.</p>
+</div>
+<div class="page-content">
+    <section class="row">
+        <div class="col-12 col-lg-8">
+            <div class="card">
+                <div class="card-body px-5 py-5">
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <div style="width:72px;height:72px;border-radius:18px;background:var(--nexus-gradient);box-shadow:var(--nexus-brand-shadow);"></div>
+                        <div>
+                            <h2 class="mb-1" style="letter-spacing:-0.02em;">NexusHub</h2>
+                            <p class="text-muted mb-0">Analytics dashboard built on top of the Mazer Bootstrap 5 template.</p>
+                        </div>
+                    </div>
+
+                    <h5>Candidate</h5>
+                    <p>
+                        <strong>Yash Chaudhary</strong> &middot; Roll No. <code>23B3033</code>
+                    </p>
+
+                    <h5 class="mt-4">What was built</h5>
+                    <ul>
+                        <li>Custom <strong>violet–teal brand theme</strong> — new SCSS palette, gradient buttons, custom cards, status pills.</li>
+                        <li>Data-driven dashboard: every KPI tile, chart, table and feed is rendered from <code>assets/static/data/data.json</code> via the Fetch API.</li>
+                        <li>Three brand-new pages — <strong>Analytics</strong>, <strong>Products</strong>, <strong>Customers</strong>, <strong>Orders</strong> — each with live search / filter wired in vanilla ES6.</li>
+                        <li>New <code>_nexushub.scss</code> module layered on top of Mazer's SCSS so upstream can still be pulled.</li>
+                        <li>Refreshed sidebar structure and menu groupings.</li>
+                        <li>Dark mode tuned to match the new palette.</li>
+                        <li>Fully responsive — tested across xs / sm / md / lg / xl breakpoints.</li>
+                    </ul>
+
+                    <h5 class="mt-4">Tech used</h5>
+                    <p>
+                        <span class="nexus-pill pill-primary">Bootstrap 5.3</span>
+                        <span class="nexus-pill pill-info">ApexCharts</span>
+                        <span class="nexus-pill pill-success">Vanilla ES6</span>
+                        <span class="nexus-pill pill-warning">SCSS</span>
+                        <span class="nexus-pill pill-primary">Vite</span>
+                        <span class="nexus-pill pill-info">Nunjucks</span>
+                    </p>
+
+                    <h5 class="mt-4">Run locally</h5>
+                    <pre class="bg-light p-3" style="border-radius:10px;"><code>npm install
+npm run dev     # launches Vite dev server
+npm run build   # produces /dist for deployment</code></pre>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-lg-4">
+            <div class="card">
+                <div class="card-header"><h4 class="mb-0">Data source</h4></div>
+                <div class="card-body">
+                    <p class="text-muted">All widgets consume the same JSON file:</p>
+                    <code>src/assets/static/data/data.json</code>
+                    <p class="text-muted mt-3 small mb-0">
+                        Swapping this for a real REST endpoint is a single-line change in
+                        <code>nexus-data.js</code> (<code>ENDPOINT</code> constant).
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header"><h4 class="mb-0">Pages added</h4></div>
+                <div class="card-body">
+                    <div class="list-group list-group-flush">
+                        <a href="index.html" class="list-group-item list-group-item-action border-0 px-0">
+                            <i class="bi bi-grid-fill me-2 text-primary"></i>Dashboard
+                        </a>
+                        <a href="analytics.html" class="list-group-item list-group-item-action border-0 px-0">
+                            <i class="bi bi-graph-up-arrow me-2 text-primary"></i>Analytics
+                        </a>
+                        <a href="products.html" class="list-group-item list-group-item-action border-0 px-0">
+                            <i class="bi bi-box-seam-fill me-2 text-primary"></i>Products
+                        </a>
+                        <a href="customers.html" class="list-group-item list-group-item-action border-0 px-0">
+                            <i class="bi bi-people-fill me-2 text-primary"></i>Customers
+                        </a>
+                        <a href="orders.html" class="list-group-item list-group-item-action border-0 px-0">
+                            <i class="bi bi-bag-check-fill me-2 text-primary"></i>Orders
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}
