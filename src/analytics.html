@@ -1,0 +1,67 @@
+{% set title = 'Analytics' %}
+{% set filename = 'analytics.html' %}
+
+{% extends 'src/layouts/master.html' %}
+
+{% block content %}
+<div class="page-heading">
+    <h3>Analytics</h3>
+    <p class="text-muted mb-0">Deep-dive into traffic, engagement, and performance — all live from data.json.</p>
+</div>
+<div class="page-content">
+    <section class="row">
+        <div class="col-12 col-lg-8">
+            <div class="card">
+                <div class="card-header"><h4 class="mb-0">Weekly Visits</h4></div>
+                <div class="card-body">
+                    <div id="chart-weekly-visits"></div>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-lg-4">
+            <div class="card">
+                <div class="card-header"><h4 class="mb-0">Device Mix</h4></div>
+                <div class="card-body">
+                    <div id="chart-device-analytics"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header"><h4 class="mb-0">Monthly Revenue vs Last Year</h4></div>
+                <div class="card-body">
+                    <div id="chart-revenue-analytics"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="row">
+        <div class="col-12 col-lg-6">
+            <div class="card">
+                <div class="card-header"><h4 class="mb-0">Traffic Sources</h4></div>
+                <div class="card-body" id="analytics-traffic">
+                    <span class="nexus-skeleton" style="display:block;height:200px;"></span>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-lg-6">
+            <div class="card">
+                <div class="card-header"><h4 class="mb-0">Revenue by Region</h4></div>
+                <div class="card-body">
+                    <div id="chart-region-analytics"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block js %}
+<script src="assets/extensions/apexcharts/apexcharts.min.js"></script>
+<script src="assets/static/js/pages/nexus-data.js"></script>
+<script src="assets/static/js/pages/nexus-analytics.js"></script>
+{% endblock %}
