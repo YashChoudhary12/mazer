@@ -1,0 +1,69 @@
+{% set title = 'Orders' %}
+{% set filename = 'orders.html' %}
+
+{% extends 'src/layouts/master.html' %}
+
+{% block content %}
+<div class="page-heading">
+    <h3>Orders</h3>
+    <p class="text-muted mb-0">Order history and status, bound to data.json.</p>
+</div>
+<div class="page-content">
+    <section class="row" id="orders-stats">
+        <div class="col-6 col-lg-3 col-md-6">
+            <div class="card nexus-stat-card"><div class="card-body"><span class="nexus-skeleton" style="display:block;height:60px;"></span></div></div>
+        </div>
+        <div class="col-6 col-lg-3 col-md-6">
+            <div class="card nexus-stat-card"><div class="card-body"><span class="nexus-skeleton" style="display:block;height:60px;"></span></div></div>
+        </div>
+        <div class="col-6 col-lg-3 col-md-6">
+            <div class="card nexus-stat-card"><div class="card-body"><span class="nexus-skeleton" style="display:block;height:60px;"></span></div></div>
+        </div>
+        <div class="col-6 col-lg-3 col-md-6">
+            <div class="card nexus-stat-card"><div class="card-body"><span class="nexus-skeleton" style="display:block;height:60px;"></span></div></div>
+        </div>
+    </section>
+
+    <section class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
+                    <h4 class="mb-0">All Orders</h4>
+                    <div class="d-flex gap-2 align-items-center">
+                        <div class="btn-group" role="group" id="order-status-filter">
+                            <button type="button" class="btn btn-sm btn-nexus" data-status="all">All</button>
+                            <button type="button" class="btn btn-sm btn-outline-secondary" data-status="Completed">Completed</button>
+                            <button type="button" class="btn btn-sm btn-outline-secondary" data-status="Processing">Processing</button>
+                            <button type="button" class="btn btn-sm btn-outline-secondary" data-status="Cancelled">Cancelled</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Product</th>
+                                    <th>Date</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="orders-body">
+                                <tr><td colspan="6"><span class="nexus-skeleton" style="display:block;height:30px;"></span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block js %}
+<script src="assets/static/js/pages/nexus-data.js"></script>
+<script src="assets/static/js/pages/nexus-orders.js"></script>
+{% endblock %}
