@@ -1,0 +1,70 @@
+{% set title = 'Customers' %}
+{% set filename = 'customers.html' %}
+
+{% extends 'src/layouts/master.html' %}
+
+{% block content %}
+<div class="page-heading">
+    <h3>Customers</h3>
+    <p class="text-muted mb-0">Your customer base, pulled from data.json. Search and filter as needed.</p>
+</div>
+<div class="page-content">
+    <section class="row" id="customer-stats">
+        <div class="col-6 col-lg-3 col-md-6">
+            <div class="card nexus-stat-card"><div class="card-body"><span class="nexus-skeleton" style="display:block;height:60px;"></span></div></div>
+        </div>
+        <div class="col-6 col-lg-3 col-md-6">
+            <div class="card nexus-stat-card"><div class="card-body"><span class="nexus-skeleton" style="display:block;height:60px;"></span></div></div>
+        </div>
+        <div class="col-6 col-lg-3 col-md-6">
+            <div class="card nexus-stat-card"><div class="card-body"><span class="nexus-skeleton" style="display:block;height:60px;"></span></div></div>
+        </div>
+        <div class="col-6 col-lg-3 col-md-6">
+            <div class="card nexus-stat-card"><div class="card-body"><span class="nexus-skeleton" style="display:block;height:60px;"></span></div></div>
+        </div>
+    </section>
+
+    <section class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
+                    <h4 class="mb-0">All Customers</h4>
+                    <div class="d-flex gap-2">
+                        <input id="customer-search" type="search" class="form-control" placeholder="Search by name or email...">
+                        <select id="customer-filter" class="form-select" style="max-width:160px">
+                            <option value="all">All Status</option>
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                            <option value="Trial">Trial</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Customer</th>
+                                    <th>Email</th>
+                                    <th>Phone</th>
+                                    <th>Plan</th>
+                                    <th>Status</th>
+                                    <th>Lifetime Spent</th>
+                                </tr>
+                            </thead>
+                            <tbody id="customers-body">
+                                <tr><td colspan="6"><span class="nexus-skeleton" style="display:block;height:30px;"></span></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block js %}
+<script src="assets/static/js/pages/nexus-data.js"></script>
+<script src="assets/static/js/pages/nexus-customers.js"></script>
+{% endblock %}
