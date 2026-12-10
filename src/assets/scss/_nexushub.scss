@@ -1,0 +1,263 @@
+// =============================================================
+// NexusHub Custom Overrides
+// Yash Chaudhary (23B3033) — Front-End Skill Assessment
+// Adds: brand gradient, redesigned stats tiles, animated badges,
+//       softer card shadows, hover transforms, dark-mode tune-ups.
+// =============================================================
+
+:root {
+  --nexus-gradient: linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%);
+  --nexus-gradient-soft: linear-gradient(135deg, rgba(124,58,237,0.12) 0%, rgba(6,182,212,0.12) 100%);
+  --nexus-brand-shadow: 0 10px 25px -5px rgba(124, 58, 237, 0.25);
+  --nexus-card-shadow: 0 1px 3px rgba(16, 24, 40, 0.06), 0 4px 20px rgba(16, 24, 40, 0.04);
+}
+
+// ------- Brand logo text (replacement when SVG not customized) -------
+.nexus-logo-text {
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+  background: var(--nexus-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  &::before {
+    content: "";
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    background: var(--nexus-gradient);
+    display: inline-block;
+    box-shadow: var(--nexus-brand-shadow);
+    position: relative;
+  }
+}
+
+// Replace bland default card look with slightly elevated feel
+.card {
+  border: 1px solid rgba(124, 58, 237, 0.04);
+  box-shadow: var(--nexus-card-shadow);
+  border-radius: 14px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+
+  &:hover {
+    box-shadow: 0 6px 24px rgba(16, 24, 40, 0.08);
+  }
+}
+
+// ---- KPI stats card ----
+.nexus-stat-card {
+  position: relative;
+  overflow: hidden;
+
+  .nexus-stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    color: #fff;
+    box-shadow: 0 6px 14px -4px rgba(0,0,0,0.15);
+
+    &.icon-primary { background: linear-gradient(135deg, #7c3aed, #a78bfa); }
+    &.icon-info    { background: linear-gradient(135deg, #06b6d4, #67e8f9); }
+    &.icon-success { background: linear-gradient(135deg, #10b981, #6ee7b7); }
+    &.icon-warning { background: linear-gradient(135deg, #f59e0b, #fcd34d); }
+    &.icon-danger  { background: linear-gradient(135deg, #ef4444, #fca5a5); }
+  }
+
+  .nexus-stat-value {
+    font-size: 1.9rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: #1e1b4b;
+    margin: 0.25rem 0;
+  }
+
+  .nexus-stat-label {
+    font-size: 0.82rem;
+    color: #7c8db5;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-weight: 600;
+  }
+
+  .nexus-stat-trend {
+    font-size: 0.82rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2rem;
+    padding: 2px 8px;
+    border-radius: 999px;
+
+    &.trend-up {
+      color: #047857;
+      background: rgba(16, 185, 129, 0.12);
+    }
+    &.trend-down {
+      color: #b91c1c;
+      background: rgba(239, 68, 68, 0.12);
+    }
+  }
+}
+
+// Hover lift for product cards
+.nexus-product-card {
+  cursor: pointer;
+  transition: transform 0.18s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+  }
+}
+
+// Status pill
+.nexus-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+
+  &.pill-success { background: rgba(16, 185, 129, 0.12); color: #047857; }
+  &.pill-warning { background: rgba(245, 158, 11, 0.12); color: #92400e; }
+  &.pill-danger  { background: rgba(239, 68, 68, 0.12); color: #b91c1c; }
+  &.pill-info    { background: rgba(6, 182, 212, 0.12); color: #155e75; }
+  &.pill-primary { background: rgba(124, 58, 237, 0.12); color: #6d28d9; }
+}
+
+// Activity feed
+.nexus-activity-item {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f1f1f6;
+
+  &:last-child { border-bottom: none; }
+
+  .avatar { flex-shrink: 0; }
+
+  .nexus-activity-text {
+    font-size: 0.9rem;
+    color: #4b5a72;
+    line-height: 1.45;
+
+    strong { color: #1e1b4b; font-weight: 700; }
+  }
+
+  .nexus-activity-time {
+    font-size: 0.75rem;
+    color: #9aa5b8;
+    margin-top: 2px;
+  }
+}
+
+// Sidebar active state override
+.sidebar-item.active .sidebar-link {
+  background: var(--nexus-gradient-soft);
+  color: #7c3aed !important;
+  border-radius: 10px;
+  font-weight: 700;
+
+  i { color: #7c3aed !important; }
+}
+
+// Page heading flourish
+.page-heading h3 {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 6px;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: 0;
+    width: 44px; height: 3px;
+    background: var(--nexus-gradient);
+    border-radius: 3px;
+  }
+}
+
+// Table head
+.table thead th {
+  background: #f9fafb;
+  color: #374151 !important;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+// Gradient button variant (used on dashboard CTAs)
+.btn-nexus {
+  background: var(--nexus-gradient);
+  color: #fff !important;
+  border: none;
+  font-weight: 600;
+  box-shadow: var(--nexus-brand-shadow);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 30px -5px rgba(124, 58, 237, 0.35);
+    color: #fff;
+  }
+}
+
+// Small loading shimmer for data-driven rows while fetching
+.nexus-skeleton {
+  display: inline-block;
+  background: linear-gradient(90deg, #eef1f8 0%, #f8f9fb 50%, #eef1f8 100%);
+  background-size: 200% 100%;
+  animation: nexus-shimmer 1.2s infinite linear;
+  border-radius: 6px;
+  height: 14px;
+  min-width: 70px;
+}
+
+@keyframes nexus-shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+// Dark mode tune-ups
+[data-bs-theme="dark"] {
+  .card {
+    border: 1px solid rgba(255,255,255,0.04);
+    background: #1a1a2e;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+  }
+
+  .nexus-stat-value { color: #e9e6ff; }
+  .nexus-stat-label { color: #94a3b8; }
+
+  .table thead th {
+    background: #212134;
+    color: #cbd5e1 !important;
+    border-bottom: 1px solid #2a2a44;
+  }
+
+  .nexus-activity-item { border-bottom: 1px solid #2a2a44; }
+
+  .nexus-skeleton {
+    background: linear-gradient(90deg, #262640 0%, #2f2f4f 50%, #262640 100%);
+    background-size: 200% 100%;
+  }
+
+  .sidebar-item.active .sidebar-link {
+    background: rgba(124, 58, 237, 0.18);
+    color: #c4b5fd !important;
+    i { color: #c4b5fd !important; }
+  }
+}

@@ -94,9 +94,11 @@ $btn-colors: (
 // Body
 //
 // Settings for the `<body>` element.
+// NexusHub custom theme — Yash Chaudhary (23B3033)
+// Soft neutral background that pairs with the purple/teal brand gradient
 
-$body-bg: #f2f7ff !default;
-$body-color: #607080 !default;
+$body-bg: #f5f3ff !default;
+$body-color: #4b5a72 !default;
 $body-text-align: null !default;
 
 // Bootstrap Variables
@@ -128,16 +130,18 @@ $grays: (
 ) !default;
 // fusv-enable
 
-$blue:    #435ebe !default;
-$indigo:  #6610f2 !default;
-$purple:  #6f42c1 !default;
-$pink:    #d63384 !default;
-$red:     #dc3545 !default;
-$orange:  #fd7e14 !default;
-$yellow:  #ffc107 !default;
-$green:   #198754 !default;
-$teal:    #20c997 !default;
-$cyan:    #0dcaf0 !default;
+// NexusHub custom palette — primary shifted to a modern violet,
+// teal pulled brighter to anchor the accent gradient
+$blue:    #7c3aed !default;
+$indigo:  #6366f1 !default;
+$purple:  #8b5cf6 !default;
+$pink:    #ec4899 !default;
+$red:     #ef4444 !default;
+$orange:  #f97316 !default;
+$yellow:  #eab308 !default;
+$green:   #10b981 !default;
+$teal:    #06b6d4 !default;
+$cyan:    #0ea5e9 !default;
 
 // scss-docs-start colors-map
 $colors: (
@@ -167,12 +171,12 @@ $light:         $gray-400 !default;
 $dark:          $body-bg;
 
 
-// Mazer Variables
+// NexusHub Sidebar
 
-$sidebar-bg: #fff !default;
-$sidebar-link-color: #25396f !default;
-$sidebar-link-hover-bg:         rgb(240, 241, 245) !default;
-$sidebar-link-hover-color:      #25396f !default;
+$sidebar-bg: #ffffff !default;
+$sidebar-link-color: #312e81 !default;
+$sidebar-link-hover-bg:         rgba(124, 58, 237, 0.08) !default;
+$sidebar-link-hover-color:      #7c3aed !default;
 $sidebar-submenu-color:         $sidebar-link-color !default;
 $sidebar-submenu-hover-color:   $primary !default;
 
@@ -643,7 +647,7 @@ $headings-font-family:        null !default;
 $headings-font-style:         null !default;
 $headings-font-weight:        700 !default;
 $headings-line-height:        1.2 !default;
-$headings-color:              #25396f !default;
+$headings-color:              #1e1b4b !default;
 
 // scss-docs-start display-headings
 $display-font-sizes: (
